@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Business Contact Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Business Contact Book</h1>
+
+        <input type="text" id="name" placeholder="Enter Name">
+
+        <input type="text" id="address" placeholder="Enter Address">
+
+        <input type="email" id="email" placeholder="Enter Email">
+
+        <input type="text" id="phone" placeholder="Enter Phone Number">
+
+        <button onclick="addContact()">Add Contact</button>
+
+        <h2>Search Contacts</h2>
+
+        <input type="text" id="search"
+        placeholder="Search by name, email or phone"
+        onkeyup="searchContact()">
+
+        <div id="contactList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
